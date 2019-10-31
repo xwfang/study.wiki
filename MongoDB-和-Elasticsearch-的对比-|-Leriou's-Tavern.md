@@ -1,0 +1,1 @@
+https://leriou.github.io/2019-01-09-mongodb-compareto-elasticsearch/
