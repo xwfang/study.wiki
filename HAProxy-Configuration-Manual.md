@@ -1,0 +1,1 @@
+https://cbonte.github.io/haproxy-dconv/1.8/snapshot/configuration.html#4-maxconn
