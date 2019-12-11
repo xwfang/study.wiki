@@ -1,1 +1,8 @@
+入门教程
 https://www.w3cschool.cn/apache_kafka/apache_kafka_introduction.html
+
+acks 性能影响说明
+https://www.cloudkarafka.com/blog/2018-09-11-performance_optimization_apache_kafka_producers_cloudkarafka.html
+
+配置手册
+https://docs.confluent.io/current/installation/configuration/broker-configs.html
