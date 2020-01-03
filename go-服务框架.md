@@ -1,0 +1,8 @@
+Go语言构建微服务一站式解决方案
+https://www.jianshu.com/p/7fe7a8507745
+
+今日头条Go建千亿级微服务的实践
+https://36kr.com/p/5073181
+
+go微服务框架go-micro深度学习
+https://juejin.im/post/5c74aa67e51d4518b656f912
