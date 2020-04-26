@@ -6,3 +6,6 @@ https://www.cloudkarafka.com/blog/2018-09-11-performance_optimization_apache_kaf
 
 配置手册
 https://docs.confluent.io/current/installation/configuration/broker-configs.html
+
+Kafka 数据可靠性深度解读
+https://www.infoq.cn/article/depth-interpretation-of-kafka-data-reliability
