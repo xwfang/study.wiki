@@ -1,1 +1,0 @@
-https://www.infoq.cn/article/depth-interpretation-of-kafka-data-reliability
