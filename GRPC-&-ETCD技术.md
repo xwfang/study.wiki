@@ -12,3 +12,6 @@ https://draveness.me/etcd-introduction/
 
 思考gRPC ：为什么是HTTP/2
 http://hengyunabc.github.io/thinking-about-grpc-http2/
+
+深入了解 gRPC：协议
+https://zhuanlan.zhihu.com/p/27595419
