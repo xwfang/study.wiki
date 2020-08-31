@@ -7,3 +7,10 @@ http://blog.oneapm.com/apm-tech/446.html
 
 TiDB和Mysql的sql差异总结
 https://blog.csdn.net/m0_37683758/article/details/86738403
+
+
+TiDB github
+https://github.com/pingcap/tidb
+
+TiDB 官方文档
+https://docs.pingcap.com/zh/tidb/stable/tidb-architecture
