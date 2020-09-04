@@ -13,3 +13,6 @@ https://www.infoq.cn/article/depth-interpretation-of-kafka-data-reliability
 kafka 官方文档 
 
 http://kafka.apachecn.org/documentation.html#implementation
+
+RocketMQ与kafka对比（18项差异）
+http://jm.taobao.org/2016/03/24/rmq-vs-kafka/
