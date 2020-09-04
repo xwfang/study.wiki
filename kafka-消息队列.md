@@ -11,7 +11,6 @@ Kafka 数据可靠性深度解读
 https://www.infoq.cn/article/depth-interpretation-of-kafka-data-reliability
 
 kafka 官方文档 
-
 http://kafka.apachecn.org/documentation.html#implementation
 
 RocketMQ与kafka对比（18项差异）
