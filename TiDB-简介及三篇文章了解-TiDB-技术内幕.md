@@ -14,3 +14,6 @@ https://github.com/pingcap/tidb
 
 TiDB 官方文档
 https://docs.pingcap.com/zh/tidb/stable/tidb-architecture
+
+TiDB 4.0 为解决热点问题做了哪些改进？
+https://zhuanlan.zhihu.com/p/164847269
