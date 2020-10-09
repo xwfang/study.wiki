@@ -16,3 +16,7 @@ https://taohuawu.club/go-netpoll-io-multiplexing-reactor
 
 Go 语言设计与实现
 https://draveness.me/golang/
+
+
+Golang构建HTTP服务（一）--- net/http库源码笔记
+https://www.cnblogs.com/Survivalist/p/10033169.html
