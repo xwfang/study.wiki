@@ -1,0 +1,10 @@
+
+浅谈CSRF攻击方式
+https://www.cnblogs.com/hyddd/archive/2009/04/09/1432744.html
+
+网易滑动验证码破解
+https://www.jianshu.com/p/f12679a63b8d
+
+
+单点登录怎么实现？
+https://mp.weixin.qq.com/s?__biz=MzI4MTY5NTk4Ng==&mid=2247489168&amp;idx=1&amp;sn=194ade3bfe3ae19436fd80853c135f54&source=41#wechat_redirect
