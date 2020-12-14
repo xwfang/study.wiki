@@ -23,3 +23,6 @@ https://chai2010.cn/advanced-go-programming-book/
 
 Golang构建HTTP服务（一）--- net/http库源码笔记
 https://www.cnblogs.com/Survivalist/p/10033169.html
+
+Go内存管理和栈扩容相关的技术
+https://zhuanlan.zhihu.com/p/28409657
