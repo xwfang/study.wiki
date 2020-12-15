@@ -26,3 +26,6 @@ https://www.cnblogs.com/Survivalist/p/10033169.html
 
 Go内存管理和栈扩容相关的技术
 https://zhuanlan.zhihu.com/p/28409657
+
+万字长文深入浅出 Golang Runtime
+https://zhuanlan.zhihu.com/p/95056679
