@@ -17,6 +17,9 @@ https://taohuawu.club/go-netpoll-io-multiplexing-reactor
 Go 语言设计与实现
 https://draveness.me/golang/
 
+煎鱼的博客
+https://eddycjy.com/posts/
+
 Go语言高级编程
 https://chai2010.cn/advanced-go-programming-book/
 
