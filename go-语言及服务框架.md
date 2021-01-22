@@ -17,6 +17,9 @@ https://taohuawu.club/go-netpoll-io-multiplexing-reactor
 Go 语言设计与实现
 https://draveness.me/golang/
 
+Go netpoll I/O 多路复用构建原生网络模型之源码深度解析
+https://cloud.tencent.com/developer/article/1536759
+
 煎鱼的博客
 https://eddycjy.com/posts/
 
