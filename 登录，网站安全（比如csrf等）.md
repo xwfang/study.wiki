@@ -2,6 +2,9 @@
 浅谈CSRF攻击方式
 https://www.cnblogs.com/hyddd/archive/2009/04/09/1432744.html
 
+前端安全系列（一）：如何防止XSS攻击？
+https://juejin.cn/post/6844903685122703367
+
 前端安全系列之二：如何防止CSRF攻击？
 https://juejin.cn/post/6844903689702866952
 
