@@ -11,6 +11,9 @@ https://juejin.cn/post/6844903685122703367
 前端安全系列之二：如何防止CSRF攻击？
 https://juejin.cn/post/6844903689702866952
 
+cors安全完全指南
+https://xz.aliyun.com/t/2745
+
 网易滑动验证码破解
 https://www.jianshu.com/p/f12679a63b8d
 
