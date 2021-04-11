@@ -16,3 +16,6 @@ https://draveness.me/whys-the-design-https-latency/
 如何看待 HTTP/3（包含对网络延时rtt的深入理解）
 
 https://www.zhihu.com/question/302412059/answer/533223530
+
+HTTPS建立连接详细过程
+https://zhuanlan.zhihu.com/p/107573461
