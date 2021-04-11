@@ -19,3 +19,6 @@ https://www.zhihu.com/question/302412059/answer/533223530
 
 HTTPS建立连接详细过程
 https://zhuanlan.zhihu.com/p/107573461
+
+错误码大全
+https://www.cnblogs.com/zhangjinghe/p/7683538.html
