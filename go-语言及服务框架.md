@@ -38,6 +38,8 @@ https://zhuanlan.zhihu.com/p/95056679
 百万 Go TCP 连接的思考: epoll方式减少资源占用
 https://colobu.com/2019/02/23/1m-go-tcp-connection/
 
+go websocket 百万长链接
+https://speakerdeck.com/eranyanay/going-infinite-handling-1m-websockets-connections-in-go?slide=13
 
 Go 编译原理及漫谈
 https://xiaomi-info.github.io/2019/11/13/golang-compiler-principle/
