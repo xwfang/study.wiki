@@ -48,3 +48,8 @@ Go 编译原理及漫谈
 https://xiaomi-info.github.io/2019/11/13/golang-compiler-principle/
 https://halfrost.com/go_command/#toc-11
 https://hao.io/2020/01/golang%e7%bc%96%e8%af%91%e5%99%a8%e6%bc%ab%e8%b0%88%ef%bc%882%ef%bc%89%e7%bc%96%e8%af%91%e5%99%a8%e7%9b%ae%e6%a0%87%e6%96%87%e4%bb%b6/
+
+Go 有深度的技术博客
+https://golang.design/go-questions/
+
+
