@@ -1,3 +1,13 @@
+OAuth2实现单点登录SSO
+
+https://www.cnblogs.com/cjsblog/p/10548022.html
+
+http://studyhost.blogspot.com/2017/01/oauthsso.html
+
+https://www.jianshu.com/p/c1bc4db4cfe4
+
+
+
 浏览器中的安全策略——系统安全、网络安全、页面安全
 https://juejin.cn/post/6857796781128974350
 
