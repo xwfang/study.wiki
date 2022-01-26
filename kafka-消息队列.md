@@ -15,3 +15,6 @@ http://kafka.apachecn.org/documentation.html#implementation
 
 RocketMQ与kafka对比（18项差异）
 http://jm.taobao.org/2016/03/24/rmq-vs-kafka/
+
+18张图带你搞透Kafka的存储架构
+https://z.itpub.net/article/detail/23669855206850749BA50599BE2D1F00
