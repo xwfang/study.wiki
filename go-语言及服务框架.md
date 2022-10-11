@@ -52,4 +52,7 @@ https://hao.io/2020/01/golang%e7%bc%96%e8%af%91%e5%99%a8%e6%bc%ab%e8%b0%88%ef%bc
 Go 有深度的技术博客
 https://golang.design/go-questions/
 
+Go 进阶训练营
+https://lailin.xyz/post/go-training-week3-sync.html
+
 
