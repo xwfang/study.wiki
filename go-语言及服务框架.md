@@ -64,3 +64,5 @@ https://www.cnblogs.com/lvpengbo/p/13973906.html
 《Golang 源码剖析系列》
 https://www.cyhone.com/articles/think-in-sync-pool/
 
+Go Channel 实现原理
+https://halfrost.com/go_channel/
