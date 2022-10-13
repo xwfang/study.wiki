@@ -61,3 +61,6 @@ https://lailin.xyz/post/go-training-week3-sync.html
 Go语言的调度模型
 https://www.cnblogs.com/lvpengbo/p/13973906.html
 
+《Golang 源码剖析系列》
+https://www.cyhone.com/articles/think-in-sync-pool/
+
